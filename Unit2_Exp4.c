@@ -54,3 +54,24 @@ int main() {
 
     return 0;
 }
+
+
+
+
+OUTPUT
+--- Menu-Driven Calculator ----
+1. Addition
+2. Subtraction
+3. Multiplication
+4. Division
+5. Exit
+Enter your choice (1-5): 1
+Enter two numbers: 10 5
+Result: 10.00 + 5.00 = 15.00
+
+--- Menu-Driven Calculator ----
+1. Addition
+2. Subtraction
+3. Multiplication
+4. Division
+5. Exit
