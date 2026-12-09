@@ -22,3 +22,13 @@ int main() {
 
     return 0;
 }
+
+
+
+
+
+OUTPUT
+Enter a string: Hello
+
+Length of string = 5
+Reverse of string = olleH
