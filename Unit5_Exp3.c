@@ -46,3 +46,16 @@ int main() {
 
     return 0;
 }
+
+
+OUTPUT
+Enter Roll No: 101
+Enter Name: Sahil
+Enter Marks: 85
+
+Student details saved to file successfully.
+
+--- Data Read From File ---
+Roll No : 101
+Name : Sahil
+Marks : 85.00
