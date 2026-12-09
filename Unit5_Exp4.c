@@ -24,3 +24,21 @@ int main() {
 
     return 0;
 }
+
+
+
+
+
+
+OUTPUT
+Enter an integer value: 25
+
+Value of num (direct) = 25
+Value via ptr (*ptr) = 25
+Value via pptr (**pptr) = 25
+
+Address of num = 1000
+Value stored in ptr = 1000
+Value stored in pptr (*pptr) = 1000
+Address of ptr (&ptr) = 2000
+Value stored in pptr itself = 2000
