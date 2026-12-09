@@ -14,3 +14,10 @@ int main() {
 
     return 0;
 }
+
+
+
+
+OUTPUT
+Enter a number: 10
+10 is Even
