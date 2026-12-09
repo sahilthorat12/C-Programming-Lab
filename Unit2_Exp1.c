@@ -19,3 +19,12 @@ int main() {
 
     return 0;
 }
+
+
+
+
+
+OUTPUT
+a + b * c     = 25
+(a + b) * c   = 30
+x < y && y < z  = 1
