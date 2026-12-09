@@ -16,3 +16,10 @@ int main() {
 
     return 0;
 }
+
+
+
+
+OUTPUT
+Enter a number: -5
+-5 is Negative
