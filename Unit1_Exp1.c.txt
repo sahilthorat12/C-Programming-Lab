@@ -37,7 +37,7 @@ int main() {
 
 
 
-
+OUTPUT
 Enter an integer: 10
 Enter a float value: 12.5
 Enter a double value: 123.456
