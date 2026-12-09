@@ -22,3 +22,14 @@ int main() {
 
     return 0;
 }
+
+
+
+
+
+
+OUTPUT
+Enter two numbers: 10 20
+
+Before swapping: x = 10, y = 20
+After swapping: x = 20, y = 10
