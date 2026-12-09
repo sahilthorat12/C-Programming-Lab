@@ -29,3 +29,22 @@ int main() {
 
     return 0;
 }
+
+
+
+
+
+
+OUTPUT
+Size of union Data = 4 bytes
+
+After assigning data.i = 65:
+data.i = 65
+
+After assigning data.f = 3.14:
+data.f = 3.14
+
+After assigning data.c = 'A':
+data.c = A
+
+All members share the same memory address: 1000
