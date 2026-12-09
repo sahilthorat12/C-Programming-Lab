@@ -19,3 +19,15 @@ int main() {
 
     return 0;
 }
+
+
+OUTPUT
+Enter an integer value: 25
+
+--- Using the variable directly ---
+Value of num = 25
+Address of num = 1000
+
+--- Using the pointer ---
+Value via ptr (*ptr) = 25
+Address stored in ptr = 1000
