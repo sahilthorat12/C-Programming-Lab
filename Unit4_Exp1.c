@@ -35,3 +35,17 @@ int main() {
 
     return 0;
 }
+
+
+
+OUTPUT
+Enter roll number: 101
+Enter name: Sahil
+Enter marks in 3 subjects: 80 85 90
+
+--- Student Details ---
+Roll Number : 101
+Name : Sahil
+Marks : 80.00, 85.00, 90.00
+Total Marks : 255.00
+Average : 85.00
